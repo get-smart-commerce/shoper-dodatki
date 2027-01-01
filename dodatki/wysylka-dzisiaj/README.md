@@ -4,7 +4,7 @@ Odlicza czas do wysyłki tego samego dnia. Zna weekendy i polskie święta.
 
 ![Wysyłka dzisiaj](../../docs/obrazy/wysylka-dzisiaj.png)
 
-[Zobacz podgląd i skopiuj kod](https://get-smart-commerce.github.io/shoper-dodatki/#wysylka-dzisiaj)
+[Zobacz podgląd i skopiuj kod](https://smart-commerce.pl/dodatki-shoper#wysylka-dzisiaj)
 
 **Gdzie umieścić:** Na stronie produktu, blisko przycisku zakupu.
 

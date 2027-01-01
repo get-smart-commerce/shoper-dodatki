@@ -4,7 +4,7 @@ Ramka z kodem rabatowym, który klient kopiuje jednym kliknięciem.
 
 ![Kod do skopiowania](../../docs/obrazy/kod-rabatowy.png)
 
-[Zobacz podgląd i skopiuj kod](https://get-smart-commerce.github.io/shoper-dodatki/#kod-rabatowy)
+[Zobacz podgląd i skopiuj kod](https://smart-commerce.pl/dodatki-shoper#kod-rabatowy)
 
 **Gdzie umieścić:** Na stronie głównej, w koszyku albo w kategorii z promocją.
 

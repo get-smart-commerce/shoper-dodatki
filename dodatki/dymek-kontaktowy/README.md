@@ -4,7 +4,7 @@ Telefon, WhatsApp, Messenger i e-mail pod jednym przyciskiem.
 
 ![Dymek kontaktowy](../../docs/obrazy/dymek-kontaktowy.png)
 
-[Zobacz podgląd i skopiuj kod](https://get-smart-commerce.github.io/shoper-dodatki/#dymek-kontaktowy)
+[Zobacz podgląd i skopiuj kod](https://smart-commerce.pl/dodatki-shoper#dymek-kontaktowy)
 
 **Gdzie umieścić:** W stopce, wtedy będzie widoczny na każdej stronie.
 

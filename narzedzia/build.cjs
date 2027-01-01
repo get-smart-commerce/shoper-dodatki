@@ -3,7 +3,7 @@ const path = require('path')
 const ROOT = path.join(__dirname, '..')
 const czytaj = (...p) => fs.readFileSync(path.join(ROOT, ...p), 'utf8')
 const opisy = require('./opisy.cjs')
-const STRONA = 'https://get-smart-commerce.github.io/shoper-dodatki/'
+const STRONA = 'https://smart-commerce.pl/dodatki-shoper'
 
 const dodatki = opisy.map((o) => {
   const js = path.join(ROOT, 'dodatki', o.slug, 'skrypt.js')
@@ -11,8 +11,20 @@ const dodatki = opisy.map((o) => {
 })
 const dane = JSON.stringify(dodatki).replace(/</g, '\\u003c')
 const html = czytaj('narzedzia', 'strona.html').replace('/*RENDER*/', () => czytaj('narzedzia', 'render.js').replace(/if \(typeof module[^\n]*\n?/, '')).replace('/*DANE*/', () => dane)
-fs.writeFileSync(path.join(ROOT, 'docs', 'index.html'), html)
-fs.writeFileSync(path.join(ROOT, 'docs', 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${STRONA}</loc></url>\n</urlset>\n`)
+if (process.argv[2]) fs.writeFileSync(path.resolve(process.argv[2]), html)
+fs.writeFileSync(path.join(ROOT, 'docs', 'index.html'), `<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darmowe dodatki do sklepu Shoper</title>
+<link rel="canonical" href="${STRONA}">
+<script>location.replace('${STRONA}' + location.hash)</script>
+<meta http-equiv="refresh" content="1;url=${STRONA}">
+</head>
+<body><p><a href="${STRONA}">Przejdź do dodatków</a></p></body>
+</html>
+`)
 
 for (const d of dodatki) {
   const pola = d.cfg.flatMap((g) => g.elements).map((e) => `- **${e.label}**${e.labelDescription ? `. ${e.labelDescription}` : ''}`).join('\n')

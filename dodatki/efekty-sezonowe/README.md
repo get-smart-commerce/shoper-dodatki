@@ -4,7 +4,7 @@
 
 ![Efekty sezonowe](../../docs/obrazy/efekty-sezonowe.png)
 
-[Zobacz podgląd i skopiuj kod](https://get-smart-commerce.github.io/shoper-dodatki/#efekty-sezonowe)
+[Zobacz podgląd i skopiuj kod](https://smart-commerce.pl/dodatki-shoper#efekty-sezonowe)
 
 **Gdzie umieścić:** W stopce albo na stronie głównej.
 

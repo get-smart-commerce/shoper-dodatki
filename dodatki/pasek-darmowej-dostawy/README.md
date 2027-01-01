@@ -4,7 +4,7 @@ Pokazuje, ile brakuje do darmowej dostawy, i sam zmienia się z koszykiem.
 
 ![Pasek darmowej dostawy](../../docs/obrazy/pasek-darmowej-dostawy.png)
 
-[Zobacz podgląd i skopiuj kod](https://get-smart-commerce.github.io/shoper-dodatki/#pasek-darmowej-dostawy)
+[Zobacz podgląd i skopiuj kod](https://smart-commerce.pl/dodatki-shoper#pasek-darmowej-dostawy)
 
 **Gdzie umieścić:** Nad stopką, na stronie produktu albo na górze sklepu.
 

@@ -2,7 +2,7 @@
 
 Siedem gotowych dodatków do sklepu na Shoperze. Ustawiasz kolory i teksty, widzisz podgląd i kopiujesz kod. Nie musisz umieć programować.
 
-### [Otwórz stronę z podglądem i kopiowaniem kodu](https://get-smart-commerce.github.io/shoper-dodatki/)
+### [Otwórz stronę z podglądem i kopiowaniem kodu](https://smart-commerce.pl/dodatki-shoper)
 
 | Dodatek | Co robi | Storefront | Starszy RWD |
 |---|---|---|---|
@@ -44,6 +44,6 @@ Napisz przez [smart-commerce.pl](https://smart-commerce.pl/shoper-api). Wstawimy
 
 ## Dla programistów
 
-Po zmianie w `dodatki/` uruchom `node narzedzia/build.cjs`. Polecenie przebuduje stronę `docs/index.html` i opisy dodatków.
+Po zmianie w `dodatki/` uruchom `node narzedzia/build.cjs`. Polecenie przebuduje opisy dodatków. Aby zapisać też stronę z podglądem, podaj ścieżkę: `node narzedzia/build.cjs podglad.html`.
 
 Licencja MIT. Projekt niezależny, nie jest oficjalnym produktem Shopera.

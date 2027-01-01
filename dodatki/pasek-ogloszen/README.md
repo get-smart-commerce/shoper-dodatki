@@ -4,7 +4,7 @@ Do trzech krótkich komunikatów na zmianę. Klient może je zatrzymać albo zam
 
 ![Pasek ogłoszeń](../../docs/obrazy/pasek-ogloszen.png)
 
-[Zobacz podgląd i skopiuj kod](https://get-smart-commerce.github.io/shoper-dodatki/#pasek-ogloszen)
+[Zobacz podgląd i skopiuj kod](https://smart-commerce.pl/dodatki-shoper#pasek-ogloszen)
 
 **Gdzie umieścić:** Na samej górze strony, nad nagłówkiem.
 

@@ -4,7 +4,7 @@ Dwa zdjęcia z suwakiem. Dobre do kosmetyków, renowacji, sprzątania i mebli.
 
 ![Przed i po](../../docs/obrazy/przed-i-po.png)
 
-[Zobacz podgląd i skopiuj kod](https://get-smart-commerce.github.io/shoper-dodatki/#przed-i-po)
+[Zobacz podgląd i skopiuj kod](https://smart-commerce.pl/dodatki-shoper#przed-i-po)
 
 **Gdzie umieścić:** W opisie marki, na stronie głównej albo na stronie informacyjnej.
 
