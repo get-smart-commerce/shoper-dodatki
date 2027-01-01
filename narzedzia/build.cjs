@@ -12,6 +12,7 @@ const dodatki = opisy.map((o) => {
 const dane = JSON.stringify(dodatki).replace(/</g, '\\u003c')
 const html = czytaj('narzedzia', 'strona.html').replace('/*RENDER*/', () => czytaj('narzedzia', 'render.js').replace(/if \(typeof module[^\n]*\n?/, '')).replace('/*DANE*/', () => dane)
 fs.writeFileSync(path.join(ROOT, 'docs', 'index.html'), html)
+fs.writeFileSync(path.join(ROOT, 'docs', 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${STRONA}</loc></url>\n</urlset>\n`)
 
 for (const d of dodatki) {
   const pola = d.cfg.flatMap((g) => g.elements).map((e) => `- **${e.label}**${e.labelDescription ? `. ${e.labelDescription}` : ''}`).join('\n')
