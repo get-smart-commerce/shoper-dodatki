@@ -1,0 +1,88 @@
+[
+  {
+    "state": "unfolded",
+    "label": "Ustawienia",
+    "elements": [
+      {
+        "type": "text",
+        "name": "telefon",
+        "label": "Telefon",
+        "supportsTranslations": true,
+        "defaultValue": "+48123456789",
+        "labelDescription": "Puste pole ukrywa przycisk."
+      },
+      {
+        "type": "text",
+        "name": "whatsapp",
+        "label": "Numer WhatsApp",
+        "supportsTranslations": true,
+        "defaultValue": "48123456789",
+        "labelDescription": "Same cyfry, z 48 na początku."
+      },
+      {
+        "type": "text",
+        "name": "messenger",
+        "label": "Nazwa strony na Facebooku",
+        "supportsTranslations": true,
+        "defaultValue": "",
+        "labelDescription": "Końcówka adresu facebook.com/..."
+      },
+      {
+        "type": "text",
+        "name": "email",
+        "label": "Adres e-mail",
+        "supportsTranslations": true,
+        "defaultValue": "sklep@example.com"
+      },
+      {
+        "type": "select",
+        "name": "strona",
+        "label": "Strona ekranu",
+        "defaultValue": "lewa",
+        "options": {
+          "isWithSearch": 0,
+          "selectOptions": [
+            {
+              "key": "lewa",
+              "label": "Lewa"
+            },
+            {
+              "key": "prawa",
+              "label": "Prawa"
+            }
+          ]
+        }
+      },
+      {
+        "type": "number",
+        "name": "odstep",
+        "label": "Odstęp od dołu (piksele)",
+        "defaultValue": 16,
+        "validators": [
+          {
+            "type": "int"
+          },
+          {
+            "type": "range",
+            "options": {
+              "min": 0,
+              "max": 300
+            }
+          }
+        ]
+      },
+      {
+        "type": "colorPicker",
+        "name": "kolor",
+        "label": "Kolor przycisku",
+        "defaultValue": "#10151f"
+      },
+      {
+        "type": "colorPicker",
+        "name": "kolor_ikony",
+        "label": "Kolor ikony",
+        "defaultValue": "#ffffff"
+      }
+    ]
+  }
+]

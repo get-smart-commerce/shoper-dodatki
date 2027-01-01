@@ -1,0 +1,48 @@
+[
+  {
+    "state": "unfolded",
+    "label": "Ustawienia",
+    "elements": [
+      {
+        "type": "text",
+        "name": "godzina",
+        "label": "Do której godziny zamówienie wychodzi tego samego dnia",
+        "supportsTranslations": true,
+        "defaultValue": "14:00"
+      },
+      {
+        "type": "select",
+        "name": "sobota",
+        "label": "Czy wysyłasz w soboty",
+        "defaultValue": "0",
+        "options": {
+          "isWithSearch": 0,
+          "selectOptions": [
+            {
+              "key": "0",
+              "label": "Nie"
+            },
+            {
+              "key": "1",
+              "label": "Tak"
+            }
+          ]
+        }
+      },
+      {
+        "type": "text",
+        "name": "wolne",
+        "label": "Dodatkowe dni bez wysyłki",
+        "supportsTranslations": true,
+        "defaultValue": "",
+        "labelDescription": "Na przykład 2027-05-28, 2027-08-16. Święta są już uwzględnione."
+      },
+      {
+        "type": "colorPicker",
+        "name": "kolor",
+        "label": "Kolor",
+        "defaultValue": "#1f5fbf"
+      }
+    ]
+  }
+]

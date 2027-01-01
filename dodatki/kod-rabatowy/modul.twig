@@ -1,0 +1,12 @@
+<style>
+.scd-kod{box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:16px 18px;border:2px dashed var(--scd-kolor);border-radius:12px;background:#fff;color:#1c2430;font-size:16px;line-height:1.4}
+.scd-kod[hidden]{display:none}
+.scd-kod p{flex:1 1 180px;margin:0;font-weight:600}
+.scd-kod button{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border:0;border-radius:8px;background:var(--scd-kolor);color:var(--scd-tekst);font-family:inherit;font-size:16px;font-weight:700;line-height:1;letter-spacing:.04em;cursor:pointer}
+.scd-kod button:focus-visible{outline:3px solid #1c2430;outline-offset:2px}
+.scd-kod svg{width:18px;height:18px;flex:none}
+</style>
+<div class="scd-kod" data-scd-kod data-do="{{ moduleConfig.wazny_do|e('html_attr') }}" style="--scd-kolor:{{ moduleConfig.kolor|e('html_attr') }};--scd-tekst:{{ moduleConfig.kolor_tekstu|e('html_attr') }}">
+  <p>{{ moduleConfig.tekst }}</p>
+  <button type="button" data-kod="{{ moduleConfig.kod|e('html_attr') }}" title="Kopiuj kod"><span aria-live="polite">{{ moduleConfig.kod }}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg></button>
+</div>

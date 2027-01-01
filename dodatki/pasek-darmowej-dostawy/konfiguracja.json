@@ -1,0 +1,55 @@
+[
+  {
+    "state": "unfolded",
+    "label": "Ustawienia",
+    "elements": [
+      {
+        "type": "number",
+        "name": "prog",
+        "label": "Od jakiej kwoty dostawa jest darmowa (zł)",
+        "defaultValue": 200,
+        "validators": [
+          {
+            "type": "int"
+          },
+          {
+            "type": "range",
+            "options": {
+              "min": 1,
+              "max": 100000
+            }
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "name": "tekst_pusty",
+        "label": "Tekst przy pustym koszyku",
+        "supportsTranslations": true,
+        "defaultValue": "Darmowa dostawa od {prog}",
+        "labelDescription": "W miejscu {prog} pojawi się kwota z pola wyżej."
+      },
+      {
+        "type": "text",
+        "name": "tekst_brakuje",
+        "label": "Tekst, gdy jeszcze brakuje",
+        "supportsTranslations": true,
+        "defaultValue": "Do darmowej dostawy brakuje {kwota}",
+        "labelDescription": "W miejscu {kwota} pojawi się brakująca suma."
+      },
+      {
+        "type": "text",
+        "name": "tekst_gotowe",
+        "label": "Tekst po osiągnięciu progu",
+        "supportsTranslations": true,
+        "defaultValue": "Masz darmową dostawę"
+      },
+      {
+        "type": "colorPicker",
+        "name": "kolor",
+        "label": "Kolor paska",
+        "defaultValue": "#1f8a4c"
+      }
+    ]
+  }
+]

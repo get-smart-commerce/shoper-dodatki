@@ -1,0 +1,16 @@
+<style>
+.scd-ogl{box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 8px;background:var(--scd-tlo);color:var(--scd-tekst);font-size:15px;line-height:1.35;text-align:center}
+.scd-ogl[hidden],.scd-ogl p[hidden],.scd-ogl button[hidden]{display:none}
+.scd-ogl p{flex:1;margin:0;padding:8px 0;font-weight:600;color:inherit}
+.scd-ogl button{flex:none;width:44px;height:44px;padding:12px;border:0;background:none;color:inherit;cursor:pointer}
+.scd-ogl button:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
+.scd-ogl svg{display:block;width:20px;height:20px}
+.scd-ogl [aria-pressed=true] .scd-ogl__stop,.scd-ogl [aria-pressed=false] .scd-ogl__graj{display:none}
+</style>
+<div class="scd-ogl" data-scd-ogl role="region" aria-label="Ogłoszenia sklepu" style="--scd-tlo:{{ moduleConfig.kolor_tla|e('html_attr') }};--scd-tekst:{{ moduleConfig.kolor_tekstu|e('html_attr') }}">
+  <button type="button" data-pauza aria-pressed="false" aria-label="Zatrzymaj zmianę ogłoszeń" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="scd-ogl__stop" d="M8 5v14M16 5v14"/><path class="scd-ogl__graj" d="M7 5l12 7-12 7z"/></svg></button>
+  {% if moduleConfig.tekst_1 %}<p>{{ moduleConfig.tekst_1 }}</p>{% endif %}
+  {% if moduleConfig.tekst_2 %}<p hidden>{{ moduleConfig.tekst_2 }}</p>{% endif %}
+  {% if moduleConfig.tekst_3 %}<p hidden>{{ moduleConfig.tekst_3 }}</p>{% endif %}
+  <button type="button" data-zamknij aria-label="Zamknij ogłoszenia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>

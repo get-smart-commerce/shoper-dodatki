@@ -1,0 +1,43 @@
+[
+  {
+    "state": "unfolded",
+    "label": "Ustawienia",
+    "elements": [
+      {
+        "type": "text",
+        "name": "tekst",
+        "label": "Tekst",
+        "supportsTranslations": true,
+        "defaultValue": "10% taniej na pierwsze zakupy"
+      },
+      {
+        "type": "text",
+        "name": "kod",
+        "label": "Kod rabatowy",
+        "supportsTranslations": true,
+        "defaultValue": "START10",
+        "labelDescription": "Taki sam kod musi istnieć w promocjach sklepu."
+      },
+      {
+        "type": "text",
+        "name": "wazny_do",
+        "label": "Ważny do",
+        "supportsTranslations": true,
+        "defaultValue": "",
+        "labelDescription": "Na przykład 2027-03-31. Po tym dniu ramka zniknie."
+      },
+      {
+        "type": "colorPicker",
+        "name": "kolor",
+        "label": "Kolor",
+        "defaultValue": "#fab80a"
+      },
+      {
+        "type": "colorPicker",
+        "name": "kolor_tekstu",
+        "label": "Kolor tekstu na przycisku",
+        "defaultValue": "#10151f"
+      }
+    ]
+  }
+]

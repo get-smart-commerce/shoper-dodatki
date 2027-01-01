@@ -1,0 +1,51 @@
+[
+  {
+    "state": "unfolded",
+    "label": "Ustawienia",
+    "elements": [
+      {
+        "type": "imageUpload",
+        "name": "zdjecie_przed",
+        "label": "Zdjęcie przed",
+        "options": {
+          "allowedExtensions": [
+            "webp",
+            "jpg",
+            "jpeg",
+            "png"
+          ]
+        },
+        "isRequired": true
+      },
+      {
+        "type": "imageUpload",
+        "name": "zdjecie_po",
+        "label": "Zdjęcie po",
+        "labelDescription": "Najlepiej w tych samych wymiarach.",
+        "options": {
+          "allowedExtensions": [
+            "webp",
+            "jpg",
+            "jpeg",
+            "png"
+          ]
+        },
+        "isRequired": true
+      },
+      {
+        "type": "text",
+        "name": "opis_przed",
+        "label": "Podpis pierwszego zdjęcia",
+        "supportsTranslations": true,
+        "defaultValue": "Przed"
+      },
+      {
+        "type": "text",
+        "name": "opis_po",
+        "label": "Podpis drugiego zdjęcia",
+        "supportsTranslations": true,
+        "defaultValue": "Po"
+      }
+    ]
+  }
+]

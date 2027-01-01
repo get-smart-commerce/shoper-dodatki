@@ -1,0 +1,9 @@
+<style>
+.scd-wysylka{box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:12px 14px;border-left:4px solid var(--scd-kolor);background:#f4f6f8;color:#1c2430;font-size:15px;line-height:1.4}
+.scd-wysylka[hidden]{display:none}
+.scd-wysylka svg{flex:none;width:24px;height:24px;color:var(--scd-kolor)}
+</style>
+<div class="scd-wysylka" data-scd-wysylka data-godzina="{{ moduleConfig.godzina|e('html_attr') }}" data-sobota="{{ moduleConfig.sobota|e('html_attr') }}" data-wolne="{{ moduleConfig.wolne|e('html_attr') }}" style="--scd-kolor:{{ moduleConfig.kolor|e('html_attr') }}" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v11H2zM14 10h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+  <span></span>
+</div>

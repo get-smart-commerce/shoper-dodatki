@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darmowe dodatki do sklepu Shoper | smart commerce</title>
+<meta name="description" content="Siedem darmowych dodatków do sklepu Shoper: pasek darmowej dostawy, licznik wysyłki, ogłoszenia, kontakt i inne. Ustaw kolor, skopiuj kod, wklej w panelu.">
+<link rel="canonical" href="https://get-smart-commerce.github.io/shoper-dodatki/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23FAB80A' stroke-width='8' stroke-linejoin='round'%3E%3Cpath d='M25.3 16h49.4l15.2 47L50 92 10.1 63z'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#f5f5f7;color:#10151f;font:17px/1.55 Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:#8a5a00}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{padding:22px 0}
+.sc{display:inline-flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.sc svg{width:32px;height:32px}.sc i{color:#fab80a;font-style:normal}
+h1{max-width:17ch;margin:26px 0 16px;font-size:clamp(34px,6vw,56px);line-height:1.06;letter-spacing:-.03em}
+h2{margin:0 0 8px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+h3{margin:0 0 10px;font-size:17px}
+.lead{max-width:60ch;margin:0 0 20px;font-size:19px}
+.lista{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 44px;padding:0;list-style:none}
+.lista a{display:flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #d6dae1;border-radius:22px;background:#fff;color:inherit;text-decoration:none;font-weight:500;font-size:16px}
+.lista a:hover{border-color:#10151f}
+.karta{margin:0 0 28px;padding:28px;border-radius:24px;background:#fff}
+.karta>p{max-width:65ch;margin:0 0 22px;color:#465063}
+.dwa{display:grid;grid-template:"u p" auto "u k" 1fr / minmax(0,300px) minmax(0,1fr);gap:22px 28px}.ust{grid-area:u}.pod{grid-area:p}.kod{grid-area:k}
+.pole{margin:0 0 14px}
+.pole label{display:block;margin:0 0 5px;font-size:15px;font-weight:500}
+.pole small{display:block;margin:4px 0 0;color:#566173;font-size:14px;line-height:1.35}
+.pole input,.pole select{width:100%;min-height:44px;padding:8px 12px;border:1px solid #8b95a5;border-radius:10px;background:#fff;color:inherit;font:inherit;font-size:16px}
+.pole input[type=color]{width:76px;padding:4px;cursor:pointer}
+iframe{display:block;width:100%;border:1px solid #d6dae1;border-radius:14px;background:#fff}
+.kopiuj{padding:20px 0 0;border-top:1px solid #e3e6eb}
+.wersje{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 14px;padding:0;border:0}
+.wersje label{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.wersje input{width:20px;height:20px;accent-color:#10151f}
+.guziki{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:0;border-radius:24px;background:#10151f;color:#fff;font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer}
+.btn:hover{background:#2b3446}
+.btn.ok{background:#1b6e3e}
+.uwagi{margin:18px 0 0;padding:0 0 0 20px;color:#465063;font-size:16px}
+.uwagi li{margin:0 0 4px}
+:focus-visible{outline:3px solid #1f5fbf;outline-offset:2px}
+ol{max-width:70ch;padding:0 0 0 22px}ol li{margin:0 0 10px}
+.pomoc{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.kontakt{background:#fab80a}.kontakt>p{color:#10151f}
+footer{padding:10px 0 50px;color:#566173;font-size:15px}
+@media(max-width:820px){.dwa{grid-template:"p" "u" "k" / minmax(0,1fr)}.pomoc{grid-template-columns:minmax(0,1fr)}.karta{padding:22px 18px;border-radius:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="sc" href="https://smart-commerce.pl/"><svg viewBox="0 0 100 100" fill="none" stroke="#FAB80A" stroke-width="6" stroke-linejoin="round" aria-hidden="true"><path d="M25.3 16h49.4l15.2 47L50 92 10.1 63z"/><path d="M47 16l34.4 20.7-9.1 39.1-39.9 3.4-15.6-36.9z"/></svg><span>smart commerce<i>.</i></span></a></div></header>
+<main class="w">
+<h1>Darmowe dodatki do sklepu Shoper</h1>
+<p class="lead">Wybierz dodatek, ustaw kolory i teksty, a potem skopiuj gotowy kod do panelu sklepu. Nie musisz umieć programować ani zakładać konta.</p>
+<ul class="lista" id="lista"></ul>
+<div id="dodatki"></div>
+<section class="karta" id="instrukcja"><h2>Jak dodać do sklepu</h2><p>Są dwa sposoby. Wybór zależy od szablonu, na którym działa Twój sklep.</p>
+<div class="pomoc"><div><h3>Szablon Storefront</h3><p>Własne moduły wymagają abonamentu Shoper Premium.</p><ol><li>W panelu otwórz <b>Wygląd i treści</b>, <b>Wygląd sklepu</b> i edycję szablonu, a potem dodaj <b>moduł własny</b>.</li><li>Wpisz nazwę i wybierz typ <b>Moduł układu strony</b>.</li><li>Wklej kody w pola <b>Twig</b>, <b>JS</b> i <b>Konfiguracja JSON</b>. Zapisz.</li><li>W edytorze układu strony wstaw moduł w wybrane miejsce. Teksty i kolory zmienisz tam jak w każdym innym module.</li></ol></div>
+<div><h3>Starszy szablon RWD</h3><p>Dotyczy szablonów sprzed Storefront.</p><ol><li>W edytorze wyglądu dodaj <b>Moduł własny</b> w trybie <b>HTML</b>.</li><li>W treści wyłącz edytor wizualny i wklej cały kod.</li><li>Zapisz i sprawdź sklep.</li><li>Jeśli kod zniknął po zapisie, sprawdź opcję <b>Wyłącz czyszczenie kodu HTML</b> w ustawieniach zaawansowanych bezpieczeństwa. Zmienia ona ochronę całego panelu, więc wklejaj potem tylko kod z zaufanych źródeł.</li></ol></div></div></section>
+<section class="karta kontakt"><h2>Nie chcesz robić tego samodzielnie?</h2><p>Napisz, który dodatek Ci się podoba i jaki masz sklep. Możemy go wstawić, dopasować do szablonu albo przygotować coś, czego tu nie ma.</p><a class="btn" href="https://smart-commerce.pl/shoper-api">Zobacz, w czym pomagamy</a></section>
+</main>
+<footer><div class="w">Kod jest darmowy, także w sklepach komercyjnych (licencja MIT). <a href="https://github.com/get-smart-commerce/shoper-dodatki">Kod na GitHubie</a>. Dodatki są niezależne i nie są oficjalnym produktem Shopera.</div></footer>
+<script>
+/*RENDER*/
+const DODATKI = /*DANE*/;
+const obraz = (sciany, sofa, dodatek) => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450"><path fill="${sciany}" d="M0 0h800v330H0z"/><path fill="#8d6e52" d="M0 330h800v120H0z"/><rect x="230" y="210" width="340" height="110" rx="24" fill="${sofa}"/><rect x="200" y="250" width="400" height="90" rx="22" fill="${sofa}"/><path d="M235 340v24M565 340v24" stroke="#3b2c20" stroke-width="12"/>${dodatek}</svg>`);
+const PRZYKLADY = {
+  zdjecie_przed: obraz('#b9b3a8', '#8a8378', '<path d="M330 265l60 30M460 270l-40 40M540 260l-30 35" stroke="#5f594f" stroke-width="6"/>'),
+  zdjecie_po: obraz('#e9eef2', '#2f6f73', '<rect x="290" y="225" width="80" height="62" rx="12" fill="#fab80a"/><circle cx="690" cy="120" r="44" fill="#fff"/>')
+};
+const KOSZYK = `<div style="margin:18px 0 0"><button type="button" id="plus" style="min-height:44px;padding:0 16px;border:1px solid #8b95a5;border-radius:8px;background:#fff;font:inherit;cursor:pointer">Dodaj produkt za 79 zł</button> <button type="button" id="zero" style="min-height:44px;padding:0 16px;border:0;background:none;font:inherit;text-decoration:underline;cursor:pointer">Opróżnij koszyk</button></div><script>(function(){var s=0,f=[],api={getDiscountedSum:function(){return{grossValue:s}},selectDiscountedSum$:function(){return{subscribe:function(x){f.push(x)}}}};function daj(){f.forEach(function(x){x({grossValue:s})})}window.useStorefront=function(x){x({eventBus:{on:function(){}},getApi:function(){return Promise.resolve(api)},getApiSync:function(){return{registerDynamic:function(){return Promise.resolve()}}}})};document.getElementById('plus').onclick=function(){s+=79;daj()};document.getElementById('zero').onclick=function(){s=0;daj()}})()<\/script>`;
+const el = (tag, wlasnosci = {}, ...dzieci) => { const n = Object.assign(document.createElement(tag), wlasnosci); n.append(...dzieci); return n; };
+const pola = (d) => d.cfg.flatMap((g) => g.elements);
+const calosc = (d, u) => renderuj(d.twig, u) + (d.js ? '\n<script>\n' + d.js + '<\/script>\n' : '');
+
+function karta(d) {
+  const ust = {}, form = el('div', { className: 'ust' }), ramka = el('iframe', { title: 'Podgląd: ' + d.nazwa, height: d.wys, loading: 'lazy' });
+  ramka.setAttribute('sandbox', 'allow-scripts');
+  ramka.setAttribute('allow', 'clipboard-write');
+  let zegar;
+  const podglad = () => {
+    const u = { ...ust };
+    if (d.slug === 'efekty-sezonowe') u.od = u.do_dnia = '';
+    if (d.slug === 'kod-rabatowy') u.wazny_do = '';
+    ramka.srcdoc = `<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><body style="margin:0;padding:20px;${d.slug === 'efekty-sezonowe' ? 'background:#cfdfeb;' : ''}font-family:Roboto,system-ui,sans-serif">${d.tylkoStorefront ? calosc(d, u).replace('<script>', () => KOSZYK + '<script>') : calosc(d, u)}</body></html>`;
+  };
+  pola(d).forEach((p) => {
+    const id = d.slug + '-' + p.name, zdjecie = p.type === 'imageUpload';
+    const pole = p.type === 'select'
+      ? el('select', { id }, ...p.options.selectOptions.map((o) => el('option', { value: o.key, textContent: o.label })))
+      : el('input', { id, type: p.type === 'colorPicker' ? 'color' : p.type === 'number' ? 'number' : 'text' });
+    if (zdjecie) { pole.placeholder = 'https://'; ust[p.name] = { paths: { original: PRZYKLADY[p.name] } }; }
+    else { pole.value = p.defaultValue ?? ''; ust[p.name] = pole.value; }
+    if (p.type === 'number') { const z = p.validators.find((v) => v.type === 'range').options; pole.min = z.min; pole.max = z.max; }
+    pole.oninput = () => {
+      ust[p.name] = zdjecie ? { paths: { original: pole.value.trim() || PRZYKLADY[p.name] } } : pole.value;
+      clearTimeout(zegar); zegar = setTimeout(podglad, 300);
+    };
+    const opis = zdjecie ? 'Adres zdjęcia. W Storefront dodasz je później w edytorze.' : p.labelDescription;
+    form.append(el('div', { className: 'pole' }, el('label', { htmlFor: id, textContent: p.label }), pole, ...(opis ? [el('small', { textContent: opis })] : [])));
+  });
+  const guziki = el('div', { className: 'guziki' });
+  const przycisk = (napis, tresc) => {
+    const b = el('button', { type: 'button', className: 'btn', textContent: napis });
+    b.onclick = async () => {
+      try { await navigator.clipboard.writeText(tresc()); b.textContent = 'Skopiowano'; b.classList.add('ok'); }
+      catch (e) { b.textContent = e.message.startsWith('Najpierw') ? e.message : 'Nie udało się skopiować'; }
+      setTimeout(() => { b.textContent = napis; b.classList.remove('ok'); }, 2200);
+    };
+    return b;
+  };
+  const konfiguracja = () => JSON.stringify(d.cfg.map((g) => ({ ...g, elements: g.elements.map((p) => p.type === 'imageUpload' ? p : { ...p, defaultValue: p.type === 'number' ? Number(ust[p.name]) : ust[p.name] }) })), null, 2);
+  const wersja = (nowa) => guziki.replaceChildren(...(nowa
+    ? [przycisk('Kopiuj Twig', () => d.twig), ...(d.js ? [przycisk('Kopiuj JS', () => d.js)] : []), przycisk('Kopiuj konfigurację', konfiguracja)]
+    : [przycisk('Kopiuj cały kod', () => {
+        const brak = pola(d).filter((p) => p.type === 'imageUpload' && ust[p.name].paths.original.startsWith('data:'));
+        if (brak.length) { const pole = document.getElementById(d.slug + '-' + brak[0].name); pole.focus(); throw new Error('Najpierw podaj adresy zdjęć'); }
+        return calosc(d, ust);
+      })]));
+  const wybor = el('fieldset', { className: 'wersje' });
+  [['Storefront (Premium)', true], ...(d.tylkoStorefront ? [] : [['Starszy szablon RWD', false]])].forEach(([napis, nowa], i) => {
+    const r = el('input', { type: 'radio', name: 'w-' + d.slug, checked: i === 0 });
+    r.onchange = () => wersja(nowa);
+    wybor.append(el('label', {}, r, napis));
+  });
+  wybor.prepend(el('legend', { textContent: 'Jaki masz szablon?', style: 'font-weight:500;padding:0' }));
+  wersja(true);
+  podglad();
+  return el('section', { className: 'karta', id: d.slug }, el('h2', { textContent: d.nazwa }), el('p', { textContent: d.krotko }),
+    el('div', { className: 'dwa' }, form, el('div', { className: 'pod' }, ramka), el('div', { className: 'kod' }, el('div', { className: 'kopiuj' }, wybor, guziki),
+      el('ul', { className: 'uwagi' }, ...['Najlepsze miejsce: ' + d.gdzie[0].toLowerCase() + d.gdzie.slice(1), ...d.uwagi, ...(d.tylkoStorefront ? ['Działa tylko w szablonach Storefront.'] : [])].map((t) => el('li', { textContent: t }))))));
+}
+DODATKI.forEach((d) => {
+  document.getElementById('lista').append(el('li', {}, el('a', { href: '#' + d.slug, textContent: d.nazwa })));
+  document.getElementById('dodatki').append(karta(d));
+});
+if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+</script>
+</body>
+</html>

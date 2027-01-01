@@ -1,0 +1,11 @@
+<style>
+.scd-dostawa{box-sizing:border-box;padding:14px 16px;border:1px solid #d9dee6;border-radius:10px;background:#fff;color:#1c2430;font-size:15px;line-height:1.4}
+.scd-dostawa p{margin:0 0 10px;font-weight:600}
+.scd-dostawa__tor{height:8px;border-radius:8px;background:#e6e9ee;overflow:hidden}
+.scd-dostawa__tor i{display:block;width:0;height:100%;border-radius:8px;background:var(--scd-kolor);transition:width .4s}
+@media(prefers-reduced-motion:reduce){.scd-dostawa__tor i{transition:none}}
+</style>
+<div class="scd-dostawa" data-scd-dostawa data-prog="{{ moduleConfig.prog|e('html_attr') }}" data-pusty="{{ moduleConfig.tekst_pusty|e('html_attr') }}" data-brakuje="{{ moduleConfig.tekst_brakuje|e('html_attr') }}" data-gotowe="{{ moduleConfig.tekst_gotowe|e('html_attr') }}" style="--scd-kolor:{{ moduleConfig.kolor|e('html_attr') }}" hidden>
+  <p aria-live="polite"></p>
+  <div class="scd-dostawa__tor" aria-hidden="true"><i></i></div>
+</div>

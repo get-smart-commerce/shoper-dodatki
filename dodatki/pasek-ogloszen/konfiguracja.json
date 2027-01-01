@@ -1,0 +1,41 @@
+[
+  {
+    "state": "unfolded",
+    "label": "Ustawienia",
+    "elements": [
+      {
+        "type": "text",
+        "name": "tekst_1",
+        "label": "Pierwszy tekst",
+        "supportsTranslations": true,
+        "defaultValue": "Darmowa dostawa od 200 zł"
+      },
+      {
+        "type": "text",
+        "name": "tekst_2",
+        "label": "Drugi tekst (opcjonalnie)",
+        "supportsTranslations": true,
+        "defaultValue": "30 dni na zwrot"
+      },
+      {
+        "type": "text",
+        "name": "tekst_3",
+        "label": "Trzeci tekst (opcjonalnie)",
+        "supportsTranslations": true,
+        "defaultValue": "Masz pytanie? Zadzwoń"
+      },
+      {
+        "type": "colorPicker",
+        "name": "kolor_tla",
+        "label": "Kolor tła",
+        "defaultValue": "#10151f"
+      },
+      {
+        "type": "colorPicker",
+        "name": "kolor_tekstu",
+        "label": "Kolor tekstu",
+        "defaultValue": "#ffffff"
+      }
+    ]
+  }
+]

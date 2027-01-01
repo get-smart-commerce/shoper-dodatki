@@ -1,0 +1,22 @@
+<style>
+.scd-kontakt{position:fixed;z-index:900;bottom:var(--scd-dol);font-size:15px;line-height:1.3}
+.scd-kontakt--lewa{left:16px}.scd-kontakt--prawa{right:16px}
+.scd-kontakt summary{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--scd-tlo);color:var(--scd-ikona);box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer;list-style:none}
+.scd-kontakt summary::-webkit-details-marker{display:none}
+.scd-kontakt svg{width:24px;height:24px;flex:none}
+.scd-kontakt__x{display:none}.scd-kontakt[open] .scd-kontakt__x{display:block}.scd-kontakt[open] .scd-kontakt__o{display:none}
+.scd-kontakt__lista{position:absolute;bottom:68px;min-width:210px;padding:8px;border-radius:14px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.scd-kontakt--lewa .scd-kontakt__lista{left:0}.scd-kontakt--prawa .scd-kontakt__lista{right:0}
+.scd-kontakt__lista a{display:flex;align-items:center;gap:12px;min-height:44px;padding:4px 10px;border-radius:9px;color:#1c2430;text-decoration:none}
+.scd-kontakt__lista a:hover{background:#eef1f5}
+.scd-kontakt summary:focus-visible,.scd-kontakt__lista a:focus-visible{outline:3px solid #1f5fbf;outline-offset:2px}
+</style>
+<details class="scd-kontakt scd-kontakt--{{ moduleConfig.strona|e('html_attr') }}" style="--scd-tlo:{{ moduleConfig.kolor|e('html_attr') }};--scd-ikona:{{ moduleConfig.kolor_ikony|e('html_attr') }};--scd-dol:{{ moduleConfig.odstep|e('html_attr') }}px">
+  <summary aria-label="Kontakt ze sklepem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="scd-kontakt__o" d="M4 5h16v11H10l-5 4v-4H4z"/><path class="scd-kontakt__x" d="M6 6l12 12M18 6L6 18"/></svg></summary>
+  <div class="scd-kontakt__lista">
+    {% if moduleConfig.telefon %}<a href="tel:{{ moduleConfig.telefon|e('html_attr') }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Zadzwoń</a>{% endif %}
+    {% if moduleConfig.whatsapp %}<a href="https://wa.me/{{ moduleConfig.whatsapp|e('html_attr') }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.600-4.500A9 9 0 1 1 8 20z"/></svg>WhatsApp</a>{% endif %}
+    {% if moduleConfig.messenger %}<a href="https://m.me/{{ moduleConfig.messenger|e('html_attr') }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c5 0 9 3.600 9 8.200s-4 8.200-9 8.200a10 10 0 0 1-2.800-.4L6 21v-3.300c-1.900-1.500-3-3.800-3-6.500C3 6.600 7 3 12 3zM7.500 13l3-3 3 2.500 3-2.500"/></svg>Messenger</a>{% endif %}
+    {% if moduleConfig.email %}<a href="mailto:{{ moduleConfig.email|e('html_attr') }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Napisz e-mail</a>{% endif %}
+  </div>
+</details>

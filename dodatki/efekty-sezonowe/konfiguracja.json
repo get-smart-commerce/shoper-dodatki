@@ -1,0 +1,87 @@
+[
+  {
+    "state": "unfolded",
+    "label": "Ustawienia",
+    "elements": [
+      {
+        "type": "select",
+        "name": "rodzaj",
+        "label": "Co ma spadać",
+        "defaultValue": "snieg",
+        "options": {
+          "isWithSearch": 0,
+          "selectOptions": [
+            {
+              "key": "snieg",
+              "label": "Śnieg"
+            },
+            {
+              "key": "serca",
+              "label": "Serca"
+            },
+            {
+              "key": "liscie",
+              "label": "Liście"
+            },
+            {
+              "key": "konfetti",
+              "label": "Konfetti"
+            }
+          ]
+        }
+      },
+      {
+        "type": "text",
+        "name": "od",
+        "label": "Od dnia",
+        "supportsTranslations": true,
+        "defaultValue": "",
+        "labelDescription": "Na przykład 01.12. Puste pole oznacza cały rok."
+      },
+      {
+        "type": "text",
+        "name": "do_dnia",
+        "label": "Do dnia",
+        "supportsTranslations": true,
+        "defaultValue": "",
+        "labelDescription": "Na przykład 06.01."
+      },
+      {
+        "type": "number",
+        "name": "ile",
+        "label": "Ile elementów naraz",
+        "defaultValue": 40,
+        "validators": [
+          {
+            "type": "int"
+          },
+          {
+            "type": "range",
+            "options": {
+              "min": 5,
+              "max": 120
+            }
+          }
+        ]
+      },
+      {
+        "type": "number",
+        "name": "czas",
+        "label": "Przez ile sekund",
+        "defaultValue": 15,
+        "validators": [
+          {
+            "type": "int"
+          },
+          {
+            "type": "range",
+            "options": {
+              "min": 3,
+              "max": 120
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
